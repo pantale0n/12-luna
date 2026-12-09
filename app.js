@@ -21,11 +21,14 @@ function cardTest (cardNumber) {
                     } else {
                         result += res;
                     }
-                } 
+                } else {
+                    result += res;
+                }
         }
             i++;
     } 
-        return result;
+    if (result % 10 > 0) 
+       return onlyNumber = false;
     }
 
 console.log(cardTest(card));
