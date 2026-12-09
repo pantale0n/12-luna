@@ -12,7 +12,7 @@ function cardTest (cardNumber) {
     }
 
     let onlyNumber = true;
-    for (let char = cardNumber.length-1; char >= cardNumber.length; i--) {
+    for (const char of card) {
         if (isNaN(Number(char))) {
             if (char === '-') {
                 continue
