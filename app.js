@@ -1,4 +1,4 @@
-const card = '4561-2612-1234-5464';
+const card = '4561-2612-1234-5467';
 
 function cardTest (cardNumber) {
     cardNumber = cardNumber.trim();
@@ -22,13 +22,16 @@ function cardTest (cardNumber) {
                         result += res;
                     }
                 } else {
-                    result += res;
+                    result += Number(char);
                 }
         }
             i++;
     } 
-    if (result % 10 > 0) 
-       return onlyNumber = false;
+    if (result % 10 > 0) {
+      return onlyNumber = false;
+    } else {
+      return onlyNumber = true;
     }
+}
 
 console.log(cardTest(card));
